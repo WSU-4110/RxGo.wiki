@@ -19,7 +19,22 @@
 * Asmahan Hussain
 * Andrew Nguyen
 * Omar Gudino
-# Meeting 5
+# Meeting 5 03/02/22
+## Members Present:
+* Asmahan Hussain
+* Andrew Nguyen
+* Omar Gudino
+# Meeting 6 03/23/22
+## Members Present:
+* Asmahan Hussain
+* Andrew Nguyen
+* Omar Gudino
+# Meeting 6 04/06/22
+## Members Present:
+* Asmahan Hussain
+* Andrew Nguyen
+* Omar Gudino
+# Meeting 6 04/20/22
 ## Members Present:
 * Asmahan Hussain
 * Andrew Nguyen
