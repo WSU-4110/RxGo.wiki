@@ -4,17 +4,17 @@
 * Andrew Nguyen
 * Omar Gudino
 * Shreeja
-# Meeting 2
+# Meeting 2 01/26/22
 ## Members Present:
 * Asmahan Hussain
 * Andrew Nguyen
 * Omar Gudino
-# Meeting 3
+# Meeting 3 02/05/22
 ## Members Present:
 * Asmahan Hussain
 * Andrew Nguyen
 * Omar Gudino
-# Meeting 4
+# Meeting 4 
 ## Members Present:
 * Asmahan Hussain
 * Andrew Nguyen
