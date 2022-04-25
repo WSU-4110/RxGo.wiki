@@ -18,6 +18,7 @@ code and create repositories so we could all work on the same project.
 * Allow doctors to send prescriptions
 * Allow doctors to see patients 
 * Add a profile to patients 
+* Use a new approach so we can get the info med working. 
 # Sprint 3 Retrospective
 * We were able to get our code working but had some difficulties with some of the functionalities.
 * We should have asked for more help. 
