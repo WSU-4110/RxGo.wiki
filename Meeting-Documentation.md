@@ -44,8 +44,8 @@
 ## Meeting Notes
 * Update group members with task complete
 1. Andrew: 
-> Java files created for java classes that need to be worked on 
-> > Adapter files created for recycler list and fragments
+> * Java files created for java classes that need to be worked on 
+> * Adapter files created for recycler list and fragments
 1. Asmahan: 
 > Created patient tabs for patient home screen
 1. Omar: 
