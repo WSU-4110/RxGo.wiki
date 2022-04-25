@@ -75,9 +75,11 @@
 * Asmahan Hussain
 * Andrew Nguyen
 * Omar Gudino
+* Shreeja
 ## Meeting Notes
 Successfully creating a main branch on github
 Created new branches for each member to work on correctly
+Discuss workload due to two group members dropping the course
 # Meeting 6 (03//22)
 ## Members Present:
 * Asmahan Hussain
