@@ -81,7 +81,7 @@
 Successfully creating a main branch on github
 Created new branches for each member to work on correctly
 Discuss workload due to two group members dropping the course
-# Meeting 6 (03/23/22)
+# Meeting 7 (03/23/22)
 ## Members Present:
 * Asmahan Hussain
 * Andrew Nguyen
@@ -97,7 +97,7 @@ Discuss workload due to two group members dropping the course
 > * Prescriber login
 1. Omar: 
 > * Prescriber login 
-# Meeting 6 (04/10/22)
+# Meeting 8 (04/10/22)
 ## Members Present:
 * Asmahan Hussain
 * Andrew Nguyen
@@ -105,7 +105,7 @@ Discuss workload due to two group members dropping the course
 ## Meeting Notes
 Discussed unit test that need to be completed
 Assign unit test functions for team members
-# Meeting 6 (04/20/22)
+# Meeting 9 (04/20/22)
 ## Members Present:
 * Asmahan Hussain
 * Andrew Nguyen
