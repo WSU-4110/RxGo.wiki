@@ -44,12 +44,12 @@ Registration and Login activity for Patients
 ## Meeting Notes
 * Update group members with task complete
 > Andrew:
-Java files created for class that need to be worked on
-Adapter files created for recycler list and fragments
+> Java files created for class that need to be worked on
+> Adapter files created for recycler list and fragments
 > Asmahan:
-Created patient tabs for patient home screen
+> Created patient tabs for patient home screen
 > Omar:
-N/A
+> N/A
 # Meeting 6 (03/06/22)
 ## Members Present:
 * Asmahan Hussain
