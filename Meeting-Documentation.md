@@ -43,13 +43,14 @@
 * Omar Gudino
 ## Meeting Notes
 * Update group members with task complete
+* Final preparations for Sprint 1
 1. Andrew: 
 > * Java files created for java classes that need to be worked on 
 > * Adapter files created for recycler list and fragments
 1. Asmahan: 
-> Created patient tabs for patient home screen
+> * Created patient tabs for patient home screen
 1. Omar: 
-> N/A
+> * N/A
 # Meeting 6 (03/06/22)
 ## Members Present:
 * Asmahan Hussain
