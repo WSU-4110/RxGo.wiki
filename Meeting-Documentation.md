@@ -26,21 +26,32 @@
 * SRS preparation
 * Define non-functional and functional requirements of the project 
 * Prepare to submit SRS forms on github repo
-# Meeting 4 (02/23/22)
+# Meeting 4 (02/06/22)
 ## Members Present:
 * Asmahan Hussain
 * Andrew Nguyen
 * Omar Gudino
 ## Meeting Notes
-
-# Meeting 5 (03/02/22)
+* Assign tasks for each group member to add to their specific branch
+* Update group members with tasks complete
+> Andrew
+Firebase database implementation
+Registration and Login activity for Patients
+# Meeting 5 (02/23/22)
 ## Members Present:
 * Asmahan Hussain
 * Andrew Nguyen
 * Omar Gudino
 ## Meeting Notes
-
-# Meeting 6 (03/23/22)
+* Update group members with task complete
+> Andrew
+Java files created for class that need to be worked on
+Adapter files created for recycler list and fragments
+> Asmahan
+Created patient tabs for patient home screen
+> Omar
+N/A
+# Meeting 6 (03/06/22)
 ## Members Present:
 * Asmahan Hussain
 * Andrew Nguyen
