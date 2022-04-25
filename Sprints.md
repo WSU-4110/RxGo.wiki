@@ -9,7 +9,7 @@ Page for sprints
 * Work on the login for prescribers 
 * Figure out how to use Github so that we can all work on the same project.
 # Sprint 2 Retrospective
-* Had trouble implementing the info med help in the file and get it running.
+* Had trouble implementing the info med help in the file and getting it running.
 * Andrew merged the projects and posted the project on Github, we learned about merging 
 code and create repositories so we could all work on the same project.
 * We had another member drop the course
