@@ -3,7 +3,8 @@
 * Asmahan Hussain
 * Andrew Nguyen
 * Omar Gudino
-* Shreeja
+* Afrin
+* Tasmina 
 ## Meeting Notes
 * Introduction to project
 * Setting up github repository 
@@ -12,6 +13,9 @@
 * Asmahan Hussain
 * Andrew Nguyen
 * Omar Gudino
+* Shreeja
+* Afrin
+* Tasmina 
 ## Meeting Notes
 * Presentation 1 preparation 
 * Go over PowerPoint slides and assign our tasks for the project
@@ -21,6 +25,9 @@
 * Asmahan Hussain
 * Andrew Nguyen
 * Omar Gudino
+* Shreeja
+* Afrin
+* Tasmina 
 ## Meeting Notes
 * SRS preparation
 * Define non-functional and functional requirements of the project 
@@ -30,6 +37,9 @@
 * Asmahan Hussain
 * Andrew Nguyen
 * Omar Gudino
+* Shreeja
+* Afrin
+* Tazmina 
 ## Meeting Notes
 * Assign tasks for each group member to add to their specific branch
 * Update group members with tasks complete
@@ -41,6 +51,9 @@
 * Asmahan Hussain
 * Andrew Nguyen
 * Omar Gudino
+* Shreeja
+* Afrin
+* Tasmina 
 ## Meeting Notes
 * Update group members with task complete
 * Final preparations for Sprint 1
@@ -51,14 +64,21 @@
 > * Created patient tabs for patient home screen
 1. Omar: 
 > * N/A
+1. Shreja:
+> * N/A
+1. Afrin:
+> * N/A
+1. Tasmina
+> * N/A
 # Meeting 6 (03/06/22)
 ## Members Present:
 * Asmahan Hussain
 * Andrew Nguyen
 * Omar Gudino
 ## Meeting Notes
-
-# Meeting 6 (04/06/22)
+Successfully creating a main branch on github
+Created new branches for each member to work on correctly
+# Meeting 6 (03//22)
 ## Members Present:
 * Asmahan Hussain
 * Andrew Nguyen
