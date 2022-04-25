@@ -7,7 +7,6 @@
 ## Meeting Notes
 * Introduction to project
 * Setting up github repository 
-* 
 # Meeting 2 (01/26/22)
 ## Members Present:
 * Asmahan Hussain
@@ -44,12 +43,12 @@ Registration and Login activity for Patients
 * Omar Gudino
 ## Meeting Notes
 * Update group members with task complete
-> Andrew
+> Andrew:
 Java files created for class that need to be worked on
 Adapter files created for recycler list and fragments
-> Asmahan
+> Asmahan:
 Created patient tabs for patient home screen
-> Omar
+> Omar:
 N/A
 # Meeting 6 (03/06/22)
 ## Members Present:
