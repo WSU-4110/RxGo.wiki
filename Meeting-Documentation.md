@@ -3,6 +3,7 @@
 * Asmahan Hussain
 * Andrew Nguyen
 * Omar Gudino
+* Shreeja
 * Afrin
 * Tasmina 
 ## Meeting Notes
