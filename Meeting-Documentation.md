@@ -55,8 +55,8 @@
 * Afrin
 * Tasmina 
 ## Meeting Notes
-* Update group members with task complete
 * Final preparations for Sprint 1
+* Update group members with task complete
 1. Andrew: 
 > * Java files created for java classes that need to be worked on 
 > * Adapter files created for recycler list and fragments
@@ -80,16 +80,48 @@
 Successfully creating a main branch on github
 Created new branches for each member to work on correctly
 Discuss workload due to two group members dropping the course
-# Meeting 6 (03//22)
+# Meeting 6 (03/23/22)
 ## Members Present:
 * Asmahan Hussain
 * Andrew Nguyen
 * Omar Gudino
 ## Meeting Notes
-
+* Final preparation for sprint 2
+* Discussed working on same tasks at once and how to avoid it
+* Discussed workload due to another member of group dropping the course
+* Update group members with task complete
+1. Andrew: 
+> * Patient fragments for home screen
+1. Asmahan: 
+> * Prescriber login
+1. Omar: 
+> * Prescriber login 
+# Meeting 6 (04/10/22)
+## Members Present:
+* Asmahan Hussain
+* Andrew Nguyen
+* Omar Gudino
+## Meeting Notes
+Discussed unit test that need to be completed
+Assign unit test functions for team members
 # Meeting 6 (04/20/22)
 ## Members Present:
 * Asmahan Hussain
 * Andrew Nguyen
 * Omar Gudino
 ## Meeting Notes
+Final preparations for sprint 3
+Practiced presentation and how we will conduct the presentation
+Discussed final tasks completed
+1. Andrew: 
+> * Drug prescriptions
+> * Saving patients
+> * Refill requests
+> * Viewing patient profile viewing
+1. Asmahan: 
+> * Drug info dialog box
+> * Patient Profile updated
+1. Omar: 
+> * Saved patient viewed on messaging page
+> * Realtime database implemented
+> * Messages sent saved in database
