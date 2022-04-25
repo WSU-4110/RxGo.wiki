@@ -33,9 +33,7 @@
 ## Meeting Notes
 * Assign tasks for each group member to add to their specific branch
 * Update group members with tasks complete
-1. Andrew: 
-``Firebase database implementation 
-``Registration and Login activity for Patients
+1. Andrew: 1. Firebase database implementation 1. Registration and Login activity for Patients
 # Meeting 5 (02/23/22)
 ## Members Present:
 * Asmahan Hussain
